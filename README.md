@@ -123,3 +123,12 @@ An integrated smart farming application designed to help farmers with agricultur
 **Thanks for visiting my profile! ❤️**
 
 </div>
+## 🐍 GitHub Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anusha-118/Anusha-118/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anusha-118/Anusha-118/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/Anusha-118/Anusha-118/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
