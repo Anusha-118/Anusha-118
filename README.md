@@ -1,60 +1,52 @@
 
-<div align="center">
+<h1 align="center">Hey there! 👋 I'm Anusha Pallem</h1>
 
-# Hi 👋, I'm Anusha Pallem
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A63D2&center=true&vCenter=true&width=700&lines=Aspiring+Software+Developer;Java+%26+Full+Stack+Developer;Information+Technology+Student+%7C+2027+Batch;Building+Projects+and+Learning+Every+Day" />
+</p>
 
-### Aspiring Software Developer | Java & Full Stack Developer
+<p align="center">
+  🎓 Information Technology Student | 2027 Batch
+</p>
 
-🎓 Information Technology Student | 2027 Batch
-
-Building practical applications and continuously improving my development skills.
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=8B7CF6&center=true&vCenter=true&width=500&lines=Java+Developer;Full+Stack+Developer;Problem+Solver;Always+Learning+New+Technologies" />
-
-<img src="https://komarev.com/ghpvc/?username=Anusha-118&label=Profile%20Views&color=8B7CF6&style=flat" />
-
-</div>
 
 ---
 
 ## 👩‍💻 About Me
 
 - 🎓 Information Technology student graduating in 2027.
-- 💻 Interested in Java, Backend Development and Full Stack Development.
-- 🌱 Currently strengthening my skills in Java and Spring Boot.
+- 💻 Interested in Java and Full Stack Development.
+- 🌱 Currently learning Java, Spring Boot and modern web technologies.
 - 🚀 Enjoy building practical projects and solving real-world problems.
-- 🎯 Working towards becoming a skilled Software Developer.
-- 🤝 Open to learning opportunities and collaboration.
+- 🎯 Aspiring to become a Software Developer.
+- 🤝 Always excited to learn and collaborate.
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**
-
+### Programming Languages
 <p>
-<img src="https://skillicons.dev/icons?i=java,js,python" />
+  <img src="https://skillicons.dev/icons?i=java,js,python" />
 </p>
 
-**Frontend Development**
-
+### Frontend Development
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,react" />
+  <img src="https://skillicons.dev/icons?i=html,css,react" />
 </p>
 
-**Backend Development**
-
+### Backend Development
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,spring" />
 </p>
 
-**Database & Development Tools**
-
+### Database & Tools
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
 </p>
 
 ---
+
 
 ## 🚀 Featured Projects
 
@@ -64,11 +56,9 @@ Building practical applications and continuously improving my development skills
 
 ### 🩺 TeleHealth Pro
 
-**Online Doctor Consultation Platform**
+An Online Doctor Consultation Platform designed to make healthcare consultations more accessible.
 
-A web-based application designed to make healthcare consultations more accessible.
-
-**Technologies:**
+**Tech Stack:**
 - Java
 - Spring Boot
 - MySQL
@@ -82,20 +72,15 @@ A web-based application designed to make healthcare consultations more accessibl
 
 ### 🌾 AgriLink
 
-**Smart Farming Platform**
+An Integrated Smart Farming Platform providing useful agricultural insights.
 
-An integrated platform providing agricultural insights to support farmers.
-
-**Key Features:**
+**Features:**
 - Crop Disease Detection
 - Profit Prediction
 - Weather & Crop Risk Analysis
 - Market Insights
 
-**Technologies:**
-- Python
-- Streamlit
-- Machine Learning
+**Tech Stack:** Python, Streamlit, Machine Learning
 
 <a href="https://github.com/Anusha-118/Agrilink">
 <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
@@ -105,29 +90,18 @@ An integrated platform providing agricultural insights to support farmers.
 </tr>
 </table>
 
+
 ---
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Anusha-118&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Anusha-118&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anusha-118&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anusha-118&layout=compact&theme=tokyonight&hide_border=true" height="170" />
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Anusha-118&theme=tokyonight&hide_border=true" width="90%"/>
-
-</div>
-
----
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Anusha-118/Anusha-118/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=Anusha-118&theme=tokyonight&hide_border=true" width="100%" />
 
 </div>
 
@@ -138,15 +112,15 @@ An integrated platform providing agricultural insights to support farmers.
 <div align="center">
 
 <a href="https://www.linkedin.com/in/anusha-pallem-34b972358">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
 </a>
 
 <a href="mailto:anushapallem459@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <a href="https://github.com/Anusha-118">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
 </a>
 
 </div>
@@ -155,10 +129,30 @@ An integrated platform providing agricultural insights to support farmers.
 
 <div align="center">
 
-### ✨ Learning | Building | Growing ✨
-
-*"Every line of code is a step towards becoming better."*
+### ✨ "Learning, Building, and Growing Every Day!" ✨
 
 **Thanks for visiting my profile! ❤️**
 
 </div>
+## 🐍 GitHub Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anusha-118/Anusha-118/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anusha-118/Anusha-118/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/Anusha-118/Anusha-118/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Anusha-118&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anusha-118&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+</p>
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Anusha-118&theme=tokyonight&hide_border=true" />
+</p>
