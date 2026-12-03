@@ -58,17 +58,17 @@
 
 An Online Doctor Consultation Platform designed to make healthcare consultations more accessible.
 
+**Key Features:**
+- User Registration and Login
+- Doctor Consultation Management
+- Patient Information Management
+- Database Integration
+
 **Tech Stack:**
 - Java
 - Spring Boot
 - MySQL
 
-<a href="https://github.com/Anusha-118/TeleHealth_Pro">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</td>
-<td width="50%">
 
 ### 🌾 AgriLink
 
