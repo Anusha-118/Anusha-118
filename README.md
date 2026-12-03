@@ -1,14 +1,22 @@
+<div align="center">
 
-<h1 align="center">Hey there! 👋 I'm Anusha Pallem</h1>
+# Hey there! 👋 I'm Anusha Pallem
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A63D2&center=true&vCenter=true&width=700&lines=Aspiring+Software+Developer;Java+%26+Full+Stack+Developer;Information+Technology+Student+%7C+2027+Batch;Building+Projects+and+Learning+Every+Day" />
+### Aspiring Software Developer | Java & Full Stack Developer
+
+🎓 Information Technology Student | 2027 Batch
+
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=8B7CF6&center=true&vCenter=true&width=500&lines=Java+Developer;Full+Stack+Developer;Passionate+Problem+Solver;Always+Learning+New+Things" />
 </p>
 
-<p align="center">
-  🎓 Information Technology Student | 2027 Batch
+<p>
+  <a href="https://github.com/Anusha-118">
+    <img src="https://komarev.com/ghpvc/?username=Anusha-118&label=Profile%20Views&color=8B7CF6&style=flat" />
+  </a>
 </p>
 
+</div>
 
 ---
 
