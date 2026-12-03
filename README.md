@@ -1,16 +1,59 @@
-## Hi there 👋
 
-<!--
-**Anusha-118/Anusha-118** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Hi 👋, I'm Anusha Pallem
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Aspiring Software Developer | Java & Full Stack Developer
+
+🎓 Information Technology Student | 2027 Batch
+
+Building practical applications and learning new technologies every day.
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+- 🎓 I'm an Information Technology student.
+- 💻 Interested in Java, Full Stack Development and Web Technologies.
+- 🌱 Currently improving my skills in Java and Spring Boot.
+- 🚀 I enjoy building projects and solving real-world problems.
+- 🎯 Aspiring to become a Software Developer.
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+Java | JavaScript | Python | SQL
+
+**Frontend**
+
+HTML | CSS | React.js
+
+**Backend**
+
+Node.js  | Spring Boot
+
+**Database**
+
+MySQL
+
+**Tools**
+
+Git | GitHub | VS Code
+
+---
+
+## 🚀 Featured Projects
+
+*Coming soon – Adding my best projects here!*
+
+---
+
+## 🤝 Connect With Me
+
+- GitHub: https://github.com/Anusha-118
+
