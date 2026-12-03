@@ -100,19 +100,6 @@ An Integrated Smart Farming Platform providing useful agricultural insights.
 </table>
 
 
-### 🌾 AgriLink – Smart Farming Platform
-
-An integrated smart farming application designed to help farmers with agricultural insights.
-
-- Crop disease detection.
-- Profit prediction.
-- Weather and crop risk analysis.
-- Market insights.
-
-**Technologies:** Python, Streamlit, Machine Learning.
-
-🔗 [View Project](https://github.com/Anusha-118/Agrilink)
-
 ---
 
 ## 📊 GitHub Statistics
