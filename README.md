@@ -1,13 +1,21 @@
 
 <div align="center">
 
-# Hi 👋, I'm Anusha Pallem
+# Hey there! 👋 I'm Anusha Pallem
 
 ### Aspiring Software Developer | Java & Full Stack Developer
 
 🎓 Information Technology Student | 2027 Batch
 
-Building practical applications and learning new technologies every day.
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=8B7CF6&center=true&vCenter=true&width=500&lines=Java+Developer;Full+Stack+Developer;Passionate+Problem+Solver;Always+Learning+New+Things" />
+</p>
+
+<p>
+  <a href="https://github.com/Anusha-118">
+    <img src="https://komarev.com/ghpvc/?username=Anusha-118&label=Profile%20Views&color=8B7CF6&style=flat" />
+  </a>
+</p>
 
 </div>
 
@@ -15,45 +23,103 @@ Building practical applications and learning new technologies every day.
 
 ## 👩‍💻 About Me
 
-- 🎓 I'm an Information Technology student.
-- 💻 Interested in Java, Full Stack Development and Web Technologies.
-- 🌱 Currently improving my skills in Java and Spring Boot.
-- 🚀 I enjoy building projects and solving real-world problems.
+- 🎓 Information Technology student graduating in 2027.
+- 💻 Interested in Java and Full Stack Development.
+- 🌱 Currently learning Java, Spring Boot and modern web technologies.
+- 🚀 Enjoy building practical projects and solving real-world problems.
 - 🎯 Aspiring to become a Software Developer.
+- 🤝 Always excited to learn and collaborate.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-**Languages**
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,python" />
+</p>
 
-Java | JavaScript | Python | SQL
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react" />
+</p>
 
-**Frontend**
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,spring" />
+</p>
 
-HTML | CSS | React.js
-
-**Backend**
-
-Node.js  | Spring Boot
-
-**Database**
-
-MySQL
-
-**Tools**
-
-Git | GitHub | VS Code
+### Database & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-*Coming soon – Adding my best projects here!*
+### 🩺 TeleHealth Pro – Online Doctor Consultation Platform
+
+A web-based platform designed to support online doctor consultations.
+
+- Developed using Java, Spring Boot and MySQL.
+- Focuses on online healthcare consultation functionality.
+
+🔗 [View Project](https://github.com/Anusha-118/TeleHealth_Pro)
+
+### 🌾 AgriLink – Smart Farming Platform
+
+An integrated smart farming application designed to help farmers with agricultural insights.
+
+- Crop disease detection.
+- Profit prediction.
+- Weather and crop risk analysis.
+- Market insights.
+
+**Technologies:** Python, Streamlit, Machine Learning.
+
+🔗 [View Project](https://github.com/Anusha-118/Agrilink)
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Anusha-118&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anusha-118&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+
+<img src="https://streak-stats.demolab.com?user=Anusha-118&theme=tokyonight&hide_border=true" width="100%" />
+
+</div>
 
 ---
 
 ## 🤝 Connect With Me
 
-- GitHub: https://github.com/Anusha-118
+<div align="center">
 
+<a href="https://www.linkedin.com/in/anusha-pallem-34b972358">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="mailto:anushapallem459@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/Anusha-118">
+  <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ "Learning, Building, and Growing Every Day!" ✨
+
+**Thanks for visiting my profile! ❤️**
+
+</div>
