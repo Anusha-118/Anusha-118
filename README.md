@@ -56,16 +56,49 @@
 
 ---
 
+
 ## 🚀 Featured Projects
 
-### 🩺 TeleHealth Pro – Online Doctor Consultation Platform
+<table>
+<tr>
+<td width="50%">
 
-A web-based platform designed to support online doctor consultations.
+### 🩺 TeleHealth Pro
 
-- Developed using Java, Spring Boot and MySQL.
-- Focuses on online healthcare consultation functionality.
+An Online Doctor Consultation Platform designed to make healthcare consultations more accessible.
 
-🔗 [View Project](https://github.com/Anusha-118/TeleHealth_Pro)
+**Tech Stack:**
+- Java
+- Spring Boot
+- MySQL
+
+<a href="https://github.com/Anusha-118/TeleHealth_Pro">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+<td width="50%">
+
+### 🌾 AgriLink
+
+An Integrated Smart Farming Platform providing useful agricultural insights.
+
+**Features:**
+- Crop Disease Detection
+- Profit Prediction
+- Weather & Crop Risk Analysis
+- Market Insights
+
+**Tech Stack:** Python, Streamlit, Machine Learning
+
+<a href="https://github.com/Anusha-118/Agrilink">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+</tr>
+</table>
+
 
 ### 🌾 AgriLink – Smart Farming Platform
 
