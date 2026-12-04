@@ -144,15 +144,4 @@ An Integrated Smart Farming Platform providing useful agricultural insights.
   </picture>
 </p>
 
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Anusha-118&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anusha-118&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Anusha-118&theme=tokyonight&hide_border=true" />
-</p>
