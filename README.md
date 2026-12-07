@@ -2,7 +2,7 @@
 <h1 align="center">Hey there! 👋 I'm Anusha Pallem</h1>
 
 <p align="center">
-  <img src="./anusha.jpg" width="180" alt="Anusha Pallem Profile Photo"/>
+  <img src="./anusha.png" width="180" alt="Anusha Pallem Profile Photo"/>
 </p>
 
 <p align="center">
