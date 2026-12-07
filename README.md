@@ -91,7 +91,6 @@ An Integrated Smart Farming Platform providing useful agricultural insights.
 </table>
 
 
----
 
 
 <h2 align="center">📊 GitHub Statistics</h2>
