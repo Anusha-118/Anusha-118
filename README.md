@@ -95,24 +95,19 @@ An Integrated Smart Farming Platform providing useful agricultural insights.
 
 <h2 align="center">📊 GitHub Statistics</h2>
 
-<table>
-<tr>
-<td width="50%">
+<p align="center">
   <img
+    width="49%"
     src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Anusha-118&theme=dracula"
     alt="GitHub Stats"
-    width="100%"
   />
-</td>
-<td width="50%">
   <img
+    width="49%"
     src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Anusha-118&theme=dracula"
     alt="Top Languages by Repository"
-    width="100%"
   />
-</td>
-</tr>
-</table>
+</p>
+
 
 
 
