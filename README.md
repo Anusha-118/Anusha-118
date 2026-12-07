@@ -2,13 +2,16 @@
 <h1 align="center">Hey there! 👋 I'm Anusha Pallem</h1>
 
 <p align="center">
+  <img src="./anusha.jpg" width="180" alt="Anusha Pallem Profile Photo"/>
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A63D2&center=true&vCenter=true&width=700&lines=Aspiring+Software+Developer;Java+%26+Full+Stack+Developer;Information+Technology+Student+%7C+2027+Batch;Building+Projects+and+Learning+Every+Day" />
 </p>
 
 <p align="center">
   🎓 Information Technology Student | 2027 Batch
 </p>
-
 
 ---
 
@@ -47,7 +50,6 @@
 
 ---
 
-
 ## 🚀 Featured Projects
 
 <table>
@@ -69,6 +71,12 @@ An Online Doctor Consultation Platform designed to make healthcare consultations
 - Spring Boot
 - MySQL
 
+<a href="https://github.com/Anusha-118/TeleHealth_Pro">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+<td width="50%">
 
 ### 🌾 AgriLink
 
@@ -90,9 +98,7 @@ An Integrated Smart Farming Platform providing useful agricultural insights.
 </tr>
 </table>
 
-
 ---
-
 
 <h2 align="center">📊 GitHub Statistics</h2>
 
@@ -105,6 +111,7 @@ An Integrated Smart Farming Platform providing useful agricultural insights.
   <img width="60%" src="https://streak-stats.demolab.com?user=Anusha-118&theme=tokyonight&hide_border=true" />
 </p>
 
+---
 
 ## 🤝 Connect With Me
 
@@ -133,6 +140,9 @@ An Integrated Smart Farming Platform providing useful agricultural insights.
 **Thanks for visiting my profile! ❤️**
 
 </div>
+
+---
+
 ## 🐍 GitHub Contribution Snake
 
 <p align="center">
@@ -142,5 +152,3 @@ An Integrated Smart Farming Platform providing useful agricultural insights.
     <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/Anusha-118/Anusha-118/output/github-contribution-grid-snake.svg">
   </picture>
 </p>
-
-
